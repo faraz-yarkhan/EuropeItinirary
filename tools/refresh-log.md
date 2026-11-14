@@ -2,6 +2,20 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-11-14 (Saturday — no new ECB rates)
+- Exchange rates: unchanged (€1 ≈ A$1.62; latest dated close found 1.6212 on 9 Nov, live quotes ~1.624).
+- Entry rules: ETIAS — still no date (Gulf News: 2026 timeline scrapped); UK ETA, Türkiye, Russia — no news; no changes.
+- Cities reviewed: **Interlaken** — Iseltwald pier still CHF 5; Jungfraujoch ~CHF 210–240 return consistent with 2026
+  guides (CHF 205–261; CHF 10 seat reservation May–Oct); Grindelwald First gondola closed for maintenance
+  26 Oct – 27 Nov 2026 (jungfrau.ch) — added to the tip.
+  **Vienna** — 48- and 72-hour tickets discontinued 1 Jan 2026; 24-hour €10.20 (€9.70 digital), 7-day €28.90
+  (wienerlinien.at) — getAround rewritten. CAT €14.90; line closed 7 Sep 2026 – end Oct 2027, CAT coaches instead
+  (cityairporttrain.com) — added. Sisi Museum reopens redesigned 19 Nov 2026 (sisimuseum-hofburg.at) — added to tip.
+  Upper Belvedere ~€17 → ~€23 and Kunsthistorisches Museum ~€21 → ~€24 (Vindobona, Jan 2026).
+- Unverified / left as is: Schönbrunn Grand Tour (€24–34 across sources; app says ~€30–45); Sisi Museum price after
+  reopening; Trümmelbach Falls and Schilthorn 2026 prices; Interlaken/Vienna hotels and halal places not re-checked today.
+- Rotation stopped after: int, vie. Next: szg, prg.
+
 ## 2026-11-13
 - Exchange rates: €1 ≈ A$1.62 (XE/Wise/TradingView ~1.624) and EUR/GBP 0.836 (Trading Economics 13 Nov) — unchanged.
 - Entry rules: ETIAS still no date ("not in operation"); UK ETA £20; Türkiye visa-free (Smartraveller "high degree of
