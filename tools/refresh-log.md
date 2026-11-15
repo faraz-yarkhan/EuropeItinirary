@@ -2,6 +2,22 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-11-16 (first weekly run)
+- Schedule: the refresh now runs weekly (Mondays 9:58 Sydney time) instead of daily; still ~2 cities per run.
+- Exchange rates: €1 ≈ A$1.63 (ECB 1.6288 on 13 Nov; was 1.62). ECB 13 Nov: CZK 24.42, DKK 7.476, HUF 365.6, PLN 4.41,
+  SEK 11.11, NOK 10.57, RON 5.35, TRY 55.7. GBP/CHF (12 Nov), ISK (10 Nov), RSD/MKD/ALL/RUB unchanged.
+- Entry rules: ETIAS — EU portal still "not in operation", no date; next eu-LISA board meeting 17–19 Nov 2026 (Newland
+  Chase) — watch for an announcement. UK ETA £20, Türkiye visa-free, Russia "Do not travel" — no changes. Smartraveller
+  levels: Serbia, Montenegro, North Macedonia "normal precautions"; Bosnia & Herzegovina, Albania, Türkiye "high degree of
+  caution".
+- Cities reviewed: **Salzburg** — Hohensalzburg €19.20 all-inclusive confirmed (festung-hohensalzburg.at); Hellbrunn
+  ~€15 → ~€16.50, open 28 Mar – 1 Nov 2026 (Ticketlens, hellbrunn.at). **Prague** — PID fares 2026: 30 min 36/39 Kč,
+  24 h 140/150 Kč app/paper (pid.cz; was ~30/~120 Kč); Jewish Museum ~500 → ~600 Kč (jewishmuseum.cz); Old Town Hall tower
+  ~300 → ~350 Kč (guides; prague.eu reduced 230 Kč); Prague Castle 450 Kč confirmed.
+- Unverified / left as is: Mozart's Birthplace (€14–18 across sources); Airport Express bus now reportedly 200 Kč (not in
+  the app text); Hallstatt bus route; Salzburg/Prague hotels and halal places not re-checked.
+- Rotation stopped after: szg, prg. Next: bud and the next city file.
+
 ## 2026-11-14 (Saturday — no new ECB rates)
 - Exchange rates: unchanged (€1 ≈ A$1.62; latest dated close found 1.6212 on 9 Nov, live quotes ~1.624).
 - Entry rules: ETIAS — still no date (Gulf News: 2026 timeline scrapped); UK ETA, Türkiye, Russia — no news; no changes.

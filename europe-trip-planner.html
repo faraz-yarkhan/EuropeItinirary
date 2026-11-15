@@ -1313,7 +1313,7 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
   <section class="out" id="out" aria-live="polite"></section>
 </main>
 
-<footer class="refresh" id="refreshFooter">Data last refreshed: 14 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
+<footer class="refresh" id="refreshFooter">Data last refreshed: 16 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
 <script>
   window.onerror = function (msg) {
     var n = document.getElementById("nojs"), e = document.getElementById("jsError");
@@ -1341,18 +1341,18 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-11-14", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-11-16", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-11-12: EUR/AUD ≈ 1.62 (XE 1.624, Telexoo 1.624 on 12 Nov);
-   GBP, CHF from the ECB reference rates of 12 Nov; CZK, DKK, ISK, PLN, SEK, NOK from the ECB rates of 10 Nov; HUF, RON, TRY from the ECB rates of 9 Nov;
+   Everything converts through the euro. Checked 2026-11-16: EUR/AUD ≈ 1.63 (ECB 1.6288 on 13 Nov; Bloomberg close 1.6277);
+   CZK, DKK, HUF, PLN, SEK, NOK, RON, TRY from the ECB reference rates of 13 Nov; GBP, CHF from 12 Nov; ISK from 10 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
-  eurAud: 1.62,
-  perEur: { EUR: 1, GBP: 0.836, CHF: 0.923, CZK: 24.34, HUF: 363.0, PLN: 4.39, DKK: 7.475, SEK: 10.99, NOK: 10.62, ISK: 137.2, RON: 5.34,
-    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 56.1, RUB: 91.3 },
+  eurAud: 1.63,
+  perEur: { EUR: 1, GBP: 0.836, CHF: 0.923, CZK: 24.42, HUF: 365.6, PLN: 4.41, DKK: 7.476, SEK: 11.11, NOK: 10.57, ISK: 137.2, RON: 5.35,
+    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.7, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
   rs: "RSD", mk: "MKD", al: "ALL", ba: "BAM", tr: "TRY", ru: "RUB" };
@@ -2257,7 +2257,7 @@ Object.assign(CITIES, {
       { n: "Sound of Music tour", t: ["family", "nature"], s: ["full"], h: "4 h", c: "~€50–60", ll: [47.8058, 13.0420], r: 2,
         d: "Film locations, the gazebo, lakes and Mondsee wedding church.",
         tip: "Half-day tours leave from Mirabellplatz." },
-      { n: "Hellbrunn Palace & trick fountains", t: ["family", "history"], s: ["e"], h: "2 h", c: "~€15", ll: [47.7630, 13.0610], r: 2,
+      { n: "Hellbrunn Palace & trick fountains", t: ["family", "history"], s: ["e"], h: "2 h", c: "~€16.50 (open late March – 1 November)", ll: [47.7630, 13.0610], r: 2,
         d: "An archbishop's pleasure palace with hidden water jets that soak visitors.",
         tip: "Bus 25 from the centre; open Apr–Oct." },
     ],
@@ -2274,7 +2274,7 @@ Object.assign(CITIES, {
       { tier: "mid", n: "Hotel Josef or Motel One Prague", area: "Old Town", note: "Modern and central." },
       { tier: "budget", n: "Hotel Mucha or Czech Inn", area: "Centre / Vinohrady", note: "From ~€70." },
     ],
-    getAround: "Walk — and take trams 22/23 up to the castle. Tickets via the PID Lítačka app (30 min ~30 Kč, 24 h ~120 Kč). Use Bolt/Uber, not street taxis.",
+    getAround: "Walk — and take trams 22/23 up to the castle. Tickets via the PID Lítačka app (30 min 36 Kč in the app / 39 Kč on paper, 24 h 140 / 150 Kč). Use Bolt/Uber, not street taxis.",
     arrive: "Airport: bus 59 + metro A, or the AE Airport Express to the main station (~35 min). Bolt ~400–600 Kč.",
     depart: "Bolt or AE bus to the airport (~35 min); trains to Vienna, Berlin and Budapest leave from Praha hlavní nádraží.",
     dishes: ["Trdelník — tourist chimney cake (not traditional, but tasty)", "Svíčková (beef in cream sauce) — halal only at halal restaurants", "Fruit dumplings (ovocné knedlíky)", "Koláče pastries", "Avoid: vepřo-knedlo-zelo (pork), most goulash unless halal"],
@@ -2303,10 +2303,10 @@ Object.assign(CITIES, {
       { n: "Charles Bridge & Malá Strana", t: ["history", "photo", "sightseeing"], s: ["m", "e"], h: "2 h", c: "Free", ll: [50.0865, 14.4114], r: 3,
         d: "Gothic bridge lined with 30 statues, then the baroque Lesser Town and the Lennon Wall.",
         tip: "Before 8:00 or after 22:00 for space." },
-      { n: "Old Town Square & Astronomical Clock", t: ["sightseeing", "history"], s: ["m", "e", "n"], h: "1.5 h", c: "Tower ~300 Kč", m: "Staroměstská · Line A", ll: [50.0870, 14.4208], r: 3,
+      { n: "Old Town Square & Astronomical Clock", t: ["sightseeing", "history"], s: ["m", "e", "n"], h: "1.5 h", c: "Tower ~350 Kč", m: "Staroměstská · Line A", ll: [50.0870, 14.4208], r: 3,
         d: "The 1410 clock's apostle parade and views from the Old Town Hall tower.",
         tip: "The tower view beats watching the clock from the crowd." },
-      { n: "Jewish Quarter (Josefov)", t: ["history", "culture"], s: ["m", "e"], h: "2 h", c: "~500 Kč", ll: [50.0900, 14.4180], r: 2, cl: [6],
+      { n: "Jewish Quarter (Josefov)", t: ["history", "culture"], s: ["m", "e"], h: "2 h", c: "~600 Kč", ll: [50.0900, 14.4180], r: 2, cl: [6],
         d: "Synagogues and the Old Jewish Cemetery.",
         tip: "Closed Saturdays and Jewish holidays." },
       { n: "Vyšehrad", t: ["history", "relaxing", "photo"], s: ["e"], h: "1.5 h", c: "Free", ll: [50.0645, 14.4180], r: 1,
