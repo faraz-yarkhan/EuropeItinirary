@@ -2,6 +2,22 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-11-23
+- Exchange rates: €1 ≈ A$1.65 (ECB 1.6487 on 20 Nov; Bloomberg 1.6470; was 1.63). ECB 20 Nov: GBP 0.837, CHF 0.922,
+  CZK 24.47, DKK 7.475, HUF 373.6, PLN 4.46, SEK 11.21, NOK 10.72, ISK 137.2, TRY 55.6. RON (13 Nov) and RSD/MKD/ALL/RUB
+  unchanged.
+- Entry rules: ETIAS — still no start date announced (latest reporting: none as of the eu-LISA autumn meetings; 2027
+  expected); UK ETA £20, Türkiye visa-free, Russia "Do not travel" (13 Jul 2026) — no changes.
+- Cities reviewed: **Budapest** — Parliament ~€30 → 14,000 Ft (~€37) for non-EEA visitors from 1 Jan 2026
+  (parlament.hu); 100E airport bus 2,200 → 2,500 Ft (bkk.hu); Rudas ~€25 → 12,000 Ft Mon–Thu / 15,000 Ft Fri–Sun, no
+  under-14s (2026 price guides); Széchenyi ~€30–35 consistent. **Rome** (first city of cities-italy.js, which follows
+  cities-central.js in the page's load order) — Borghese ~€15–22 → €18 incl. €2 booking fee
+  (galleriaborghese.cultura.gov.it); Pompeii ~€22 → €20 / €25 Pompeii+ from 12 Jan 2026 (pompeiisites.org); Vatican
+  Museums €25 online, metro €1.50, Leonardo Express €14, Fiumicino taxi €55 confirmed.
+- Unverified / left as is: Colosseum (€18 + €2 vs "from €25" in 2026 guides — check coopculture.it); St Peter's dome
+  (€6–12); BKK 24/72-hour pass prices; Budapest/Rome hotels and halal places not re-checked.
+- Rotation stopped after: bud, rom. Next: flr, vce.
+
 ## 2026-11-16 (first weekly run)
 - Schedule: the refresh now runs weekly (Mondays 9:58 Sydney time) instead of daily; still ~2 cities per run.
 - Exchange rates: €1 ≈ A$1.63 (ECB 1.6288 on 13 Nov; was 1.62). ECB 13 Nov: CZK 24.42, DKK 7.476, HUF 365.6, PLN 4.41,

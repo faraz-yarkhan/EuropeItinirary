@@ -469,7 +469,7 @@ Object.assign(CITIES, {
       { tier: "budget", n: "Hotel Moments or Maverick City Lodge", area: "Centre", note: "Great value." },
     ],
     getAround: "Metro, trams 2 (scenic riverside) and 4/6; the BudapestGO app sells tickets and 24/72-h passes. Bolt is cheap; avoid unofficial taxis.",
-    arrive: "Airport: 100E airport bus to Deák Ferenc tér (~40 min, ~2,200 Ft). Bolt ~10,000 Ft.",
+    arrive: "Airport: 100E airport bus to Deák Ferenc tér (~40 min, 2,500 Ft). Bolt ~10,000 Ft.",
     depart: "100E bus or Bolt to the airport (~35 min). Trains to Vienna leave from Keleti.",
     dishes: ["Goulash (gulyás) — beef, but usually not halal; try it at a halal restaurant", "Lángos (fried dough with sour cream and cheese)", "Chimney cake (kürtőskalács)", "Dobos torte and Somlói galuska", "Paprika chicken (paprikás csirke) — halal versions exist"],
     halal: [
@@ -491,7 +491,7 @@ Object.assign(CITIES, {
     ],
     night: ["Danube cruise past the lit-up Parliament.", "Evening thermal bath at Széchenyi or Gellért."],
     places: [
-      { n: "Hungarian Parliament", t: ["history", "sightseeing", "photo"], s: ["m", "e"], h: "1.5 h", c: "~€30 for non-EU visitors", m: "Kossuth Lajos tér · M2", ll: [47.5070, 19.0457], r: 3,
+      { n: "Hungarian Parliament", t: ["history", "sightseeing", "photo"], s: ["m", "e"], h: "1.5 h", c: "14,000 Ft (~€37) for non-EEA visitors", m: "Kossuth Lajos tér · M2", ll: [47.5070, 19.0457], r: 3,
         d: "The neo-Gothic giant on the Danube: guided tours of the dome hall and the Holy Crown.",
         tip: "Book a guided tour online." },
       { n: "Buda Castle, Fisherman's Bastion & Matthias Church", t: ["history", "photo", "sightseeing"], s: ["m", "e"], h: "3 h", c: "Mostly free", ll: [47.5021, 19.0347], r: 3,
@@ -506,7 +506,7 @@ Object.assign(CITIES, {
       { n: "St Stephen's Basilica", t: ["history", "sightseeing"], s: ["m", "e"], h: "1 h", c: "~€6–10", m: "Bajcsy-Zsilinszky út · M1", ll: [47.5009, 19.0539], r: 2,
         d: "Domed basilica with a panoramic terrace.",
         tip: "Climb (or lift) to the dome for 360° views." },
-      { n: "Rudas Baths (Ottoman)", t: ["islamic", "relaxing", "history"], s: ["e", "n"], h: "2 h", c: "~€25", ll: [47.4893, 19.0475], r: 2,
+      { n: "Rudas Baths (Ottoman)", t: ["islamic", "relaxing", "history"], s: ["e", "n"], h: "2 h", c: "12,000 Ft Mon–Thu, 15,000 Ft Fri–Sun (~€32–40); no under-14s", ll: [47.4893, 19.0475], r: 2,
         d: "A 1550s Ottoman bath with an octagonal pool under a dome, plus a rooftop hot tub over the Danube.",
         tip: "The Ottoman section has single-gender days (check the schedule) — good for modesty." },
       { n: "Great Market Hall & Danube Promenade", t: ["food", "shopping"], s: ["m", "e"], h: "1.5 h", c: "Free", ll: [47.4872, 19.0585], r: 2, cl: [0],

@@ -1313,7 +1313,7 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
   <section class="out" id="out" aria-live="polite"></section>
 </main>
 
-<footer class="refresh" id="refreshFooter">Data last refreshed: 16 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
+<footer class="refresh" id="refreshFooter">Data last refreshed: 23 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
 <script>
   window.onerror = function (msg) {
     var n = document.getElementById("nojs"), e = document.getElementById("jsError");
@@ -1341,18 +1341,18 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-11-16", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-11-23", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-11-16: EUR/AUD ≈ 1.63 (ECB 1.6288 on 13 Nov; Bloomberg close 1.6277);
-   CZK, DKK, HUF, PLN, SEK, NOK, RON, TRY from the ECB reference rates of 13 Nov; GBP, CHF from 12 Nov; ISK from 10 Nov;
+   Everything converts through the euro. Checked 2026-11-23: EUR/AUD ≈ 1.65 (ECB 1.6487 on 20 Nov; Bloomberg close 1.6470);
+   GBP, CHF, CZK, DKK, HUF, ISK, PLN, SEK, NOK, TRY from the ECB reference rates of 20 Nov; RON from 13 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
-  eurAud: 1.63,
-  perEur: { EUR: 1, GBP: 0.836, CHF: 0.923, CZK: 24.42, HUF: 365.6, PLN: 4.41, DKK: 7.476, SEK: 11.11, NOK: 10.57, ISK: 137.2, RON: 5.35,
-    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.7, RUB: 91.3 },
+  eurAud: 1.65,
+  perEur: { EUR: 1, GBP: 0.837, CHF: 0.922, CZK: 24.47, HUF: 373.6, PLN: 4.46, DKK: 7.475, SEK: 11.21, NOK: 10.72, ISK: 137.2, RON: 5.35,
+    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.6, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
   rs: "RSD", mk: "MKD", al: "ALL", ba: "BAM", tr: "TRY", ru: "RUB" };
@@ -2331,7 +2331,7 @@ Object.assign(CITIES, {
       { tier: "budget", n: "Hotel Moments or Maverick City Lodge", area: "Centre", note: "Great value." },
     ],
     getAround: "Metro, trams 2 (scenic riverside) and 4/6; the BudapestGO app sells tickets and 24/72-h passes. Bolt is cheap; avoid unofficial taxis.",
-    arrive: "Airport: 100E airport bus to Deák Ferenc tér (~40 min, ~2,200 Ft). Bolt ~10,000 Ft.",
+    arrive: "Airport: 100E airport bus to Deák Ferenc tér (~40 min, 2,500 Ft). Bolt ~10,000 Ft.",
     depart: "100E bus or Bolt to the airport (~35 min). Trains to Vienna leave from Keleti.",
     dishes: ["Goulash (gulyás) — beef, but usually not halal; try it at a halal restaurant", "Lángos (fried dough with sour cream and cheese)", "Chimney cake (kürtőskalács)", "Dobos torte and Somlói galuska", "Paprika chicken (paprikás csirke) — halal versions exist"],
     halal: [
@@ -2353,7 +2353,7 @@ Object.assign(CITIES, {
     ],
     night: ["Danube cruise past the lit-up Parliament.", "Evening thermal bath at Széchenyi or Gellért."],
     places: [
-      { n: "Hungarian Parliament", t: ["history", "sightseeing", "photo"], s: ["m", "e"], h: "1.5 h", c: "~€30 for non-EU visitors", m: "Kossuth Lajos tér · M2", ll: [47.5070, 19.0457], r: 3,
+      { n: "Hungarian Parliament", t: ["history", "sightseeing", "photo"], s: ["m", "e"], h: "1.5 h", c: "14,000 Ft (~€37) for non-EEA visitors", m: "Kossuth Lajos tér · M2", ll: [47.5070, 19.0457], r: 3,
         d: "The neo-Gothic giant on the Danube: guided tours of the dome hall and the Holy Crown.",
         tip: "Book a guided tour online." },
       { n: "Buda Castle, Fisherman's Bastion & Matthias Church", t: ["history", "photo", "sightseeing"], s: ["m", "e"], h: "3 h", c: "Mostly free", ll: [47.5021, 19.0347], r: 3,
@@ -2368,7 +2368,7 @@ Object.assign(CITIES, {
       { n: "St Stephen's Basilica", t: ["history", "sightseeing"], s: ["m", "e"], h: "1 h", c: "~€6–10", m: "Bajcsy-Zsilinszky út · M1", ll: [47.5009, 19.0539], r: 2,
         d: "Domed basilica with a panoramic terrace.",
         tip: "Climb (or lift) to the dome for 360° views." },
-      { n: "Rudas Baths (Ottoman)", t: ["islamic", "relaxing", "history"], s: ["e", "n"], h: "2 h", c: "~€25", ll: [47.4893, 19.0475], r: 2,
+      { n: "Rudas Baths (Ottoman)", t: ["islamic", "relaxing", "history"], s: ["e", "n"], h: "2 h", c: "12,000 Ft Mon–Thu, 15,000 Ft Fri–Sun (~€32–40); no under-14s", ll: [47.4893, 19.0475], r: 2,
         d: "A 1550s Ottoman bath with an octagonal pool under a dome, plus a rooftop hot tub over the Danube.",
         tip: "The Ottoman section has single-gender days (check the schedule) — good for modesty." },
       { n: "Great Market Hall & Danube Promenade", t: ["food", "shopping"], s: ["m", "e"], h: "1.5 h", c: "Free", ll: [47.4872, 19.0585], r: 2, cl: [0],
@@ -2439,7 +2439,7 @@ Object.assign(CITIES, {
       { n: "Trevi Fountain, Spanish Steps & Piazza Navona walk", t: ["sightseeing", "photo"], s: ["e", "n"], h: "2.5 h", c: "Trevi basin €2", ll: [41.9009, 12.4833], r: 3,
         d: "Rome's baroque heart on foot: fountains, squares and gelato.",
         tip: "Throw a coin over your left shoulder to come back." },
-      { n: "Borghese Gallery & Villa Borghese", t: ["culture", "nature"], s: ["m", "e"], h: "2.5 h", c: "~€15–22", ll: [41.9142, 12.4921], r: 2, cl: [1],
+      { n: "Borghese Gallery & Villa Borghese", t: ["culture", "nature"], s: ["m", "e"], h: "2.5 h", c: "€18 incl. the €2 booking fee", ll: [41.9142, 12.4921], r: 2, cl: [1],
         d: "Bernini's sculptures and Caravaggios in a villa, inside Rome's central park.",
         tip: "Timed two-hour entries must be booked ahead. Closed Mondays." },
       { n: "Trastevere", t: ["food", "photo", "nightlife"], s: ["e", "n"], h: "2 h", c: "Free", ll: [41.8890, 12.4700], r: 2,
@@ -2448,7 +2448,7 @@ Object.assign(CITIES, {
       { n: "Grand Mosque of Rome", t: ["islamic", "culture"], s: ["m", "e"], h: "1.5 h", c: "Free", ll: [41.9372, 12.4980], r: 2,
         d: "A modern masterpiece with a forest of palm-like columns, for up to 12,000 worshippers.",
         tip: "Tourist visits are usually on set mornings; check the times and dress modestly." },
-      { n: "Pompeii (from Rome)", t: ["history"], s: ["full"], h: "Full day", c: "~€22 + train", ll: [40.7490, 14.4848], r: 2,
+      { n: "Pompeii (from Rome)", t: ["history"], s: ["full"], h: "Full day", c: "€20 (€25 Pompeii+) + train", ll: [40.7490, 14.4848], r: 2,
         x: "Frecciarossa to Naples (~1 h 10), then Circumvesuviana to Pompei Scavi (~35 min). Long day.",
         d: "The Roman town buried by Vesuvius in 79 AD.",
         tip: "Better from the Amalfi Coast/Sorrento if that's on your route." },
