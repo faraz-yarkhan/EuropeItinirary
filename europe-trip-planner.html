@@ -1313,7 +1313,7 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
   <section class="out" id="out" aria-live="polite"></section>
 </main>
 
-<footer class="refresh" id="refreshFooter">Data last refreshed: 23 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
+<footer class="refresh" id="refreshFooter">Data last refreshed: 30 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
 <script>
   window.onerror = function (msg) {
     var n = document.getElementById("nojs"), e = document.getElementById("jsError");
@@ -1341,17 +1341,17 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-11-23", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-11-30", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-11-23: EUR/AUD ≈ 1.65 (ECB 1.6487 on 20 Nov; Bloomberg close 1.6470);
-   GBP, CHF, CZK, DKK, HUF, ISK, PLN, SEK, NOK, TRY from the ECB reference rates of 20 Nov; RON from 13 Nov;
+   Everything converts through the euro. Checked 2026-11-30: EUR/AUD ≈ 1.65 (ECB 1.6487 on 20 Nov; 27 Nov AUD rate not found);
+   GBP, CHF, SEK from the ECB reference rates of 27 Nov; CZK, DKK, HUF, ISK, PLN, NOK, TRY from 20 Nov; RON from 13 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
   eurAud: 1.65,
-  perEur: { EUR: 1, GBP: 0.837, CHF: 0.922, CZK: 24.47, HUF: 373.6, PLN: 4.46, DKK: 7.475, SEK: 11.21, NOK: 10.72, ISK: 137.2, RON: 5.35,
+  perEur: { EUR: 1, GBP: 0.835, CHF: 0.916, CZK: 24.47, HUF: 373.6, PLN: 4.46, DKK: 7.475, SEK: 11.21, NOK: 10.72, ISK: 137.2, RON: 5.35,
     RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.6, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
@@ -2467,7 +2467,7 @@ Object.assign(CITIES, {
       { tier: "budget", n: "Plus Florence or Hostel Archi Rossi (private rooms)", area: "Station", note: "Good value with pools/terraces." },
     ],
     getAround: "Walk — the centre is compact. Tram T2 runs to the airport. Buses for Piazzale Michelangelo and Fiesole.",
-    arrive: "Florence airport: tram T2 to Unità/SMN (~20 min, €1.70). Pisa airport: PisaMover + train (~1 h 15). High-speed trains arrive at Santa Maria Novella.",
+    arrive: "Florence airport: tram T2 to Unità/SMN (~20 min, ~€2). Pisa airport: PisaMover + train (~1 h 15). High-speed trains arrive at Santa Maria Novella.",
     depart: "Tram to the airport ~20 min; trains to Rome (1.5 h), Venice (2 h), Milan (1 h 55).",
     dishes: ["Bistecca alla fiorentina — a T-bone for two (halal versions at a few halal steakhouses)", "Lampredotto (tripe — not halal)", "Schiacciata sandwiches (All'Antico Vinaio — choose vegetarian or tuna)", "Ribollita (bread and vegetable soup)", "Gelato and cantucci biscuits"],
     halal: [
@@ -2490,10 +2490,10 @@ Object.assign(CITIES, {
     ],
     night: ["Sunset at Piazzale Michelangelo, then dinner across the river.", "Evening walk: Piazza della Signoria → Ponte Vecchio lit up."],
     places: [
-      { n: "Uffizi Gallery", t: ["culture", "history"], s: ["m"], h: "3 h", c: "~€25–29 (peak season)", ll: [43.7678, 11.2553], r: 3, cl: [1],
+      { n: "Uffizi Gallery", t: ["culture", "history"], s: ["m"], h: "3 h", c: "€25 (~€29 booked online); €16 from 16:00", ll: [43.7678, 11.2553], r: 3, cl: [1],
         d: "Botticelli's Birth of Venus and Primavera, Leonardo, Caravaggio and views of the Arno.",
         tip: "Closed Mondays. Book the first slot; the café terrace looks onto the Palazzo Vecchio." },
-      { n: "Accademia Gallery (Michelangelo's David)", t: ["culture"], s: ["m", "e"], h: "1.5 h", c: "~€16–20", ll: [43.7768, 11.2588], r: 3, cl: [1],
+      { n: "Accademia Gallery (Michelangelo's David)", t: ["culture"], s: ["m", "e"], h: "1.5 h", c: "€20 booked online (€16 + €4 fee)", ll: [43.7768, 11.2588], r: 3, cl: [1],
         d: "The original David and Michelangelo's unfinished Prisoners.",
         tip: "Closed Mondays; book a timed entry." },
       { n: "Duomo: dome climb & baptistery", t: ["history", "photo", "sightseeing"], s: ["m", "e"], h: "2.5 h", c: "~€30 (Brunelleschi Pass)", ll: [43.7731, 11.2560], r: 3,
@@ -2502,7 +2502,7 @@ Object.assign(CITIES, {
       { n: "Ponte Vecchio & Oltrarno", t: ["sightseeing", "shopping"], s: ["e", "n"], h: "2 h", c: "Free", ll: [43.7680, 11.2531], r: 2,
         d: "The goldsmiths' bridge, Pitti Palace and the artisan workshops of the Oltrarno.",
         tip: "Boboli Gardens (behind the Pitti) for city views." },
-      { n: "Piazza della Signoria & Palazzo Vecchio", t: ["history", "culture"], s: ["m", "e"], h: "1.5 h", c: "Square free; palace ~€15", ll: [43.7696, 11.2558], r: 2,
+      { n: "Piazza della Signoria & Palazzo Vecchio", t: ["history", "culture"], s: ["m", "e"], h: "1.5 h", c: "Square free; palace ~€18", ll: [43.7696, 11.2558], r: 2,
         d: "Open-air sculptures in the Loggia dei Lanzi and the town hall's frescoed halls and tower.",
         tip: "Tower closes in bad weather." },
       { n: "Pisa & the Leaning Tower", t: ["sightseeing", "photo", "family"], s: ["m", "e"], h: "4 h", c: "Tower ~€20", ll: [43.7230, 10.3966], r: 2,

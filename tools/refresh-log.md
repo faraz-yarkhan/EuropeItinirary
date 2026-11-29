@@ -2,6 +2,21 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-11-30
+- Exchange rates: €1 ≈ A$1.65 unchanged (27 Nov ECB AUD rate not found; 20 Nov 1.6487). ECB 27 Nov: GBP 0.837 → 0.835,
+  CHF 0.922 → 0.916, SEK 11.21 unchanged (Central Bank of Malta, Bank of Finland). Others unchanged.
+- Entry rules: ETIAS — still no date (EU site "not in operation" as of 18 Nov, europeentryguide.com); UK ETA £20,
+  Türkiye visa-free, Russia "Do not travel" — no news, no changes. Venice 2027 access-fee dates still not official
+  (cda.ve.it: published once the 2027 acts are approved; press: 72 days, 26 Mar – 15 Aug, €10 cap) — no change.
+- Cities reviewed: **Florence** — Uffizi "~€25–29 (peak season)" → €25 (~€29 online), €16 from 16:00 (winter
+  discount discontinued; uffizi.it, 2026 guides); Accademia ~€16–20 → €20 online (€16 + €4 fee) from 1 Feb 2026;
+  Palazzo Vecchio ~€15 → ~€18 (Feb 2026 price, 2026 guide); airport tram €1.70 → ~€2 (single fare rose 1 Aug 2026 per
+  2026 guides); Brunelleschi Pass €30 and Pisa tower ~€20 confirmed. **Venice** — no price changes made.
+- Unverified / left as is: Venice vaporetto single (app €9.50; one guide says ~€7 — not credible enough to change),
+  24 h pass, Doge's Palace (resellers ~€35 vs app ~€30) and St Mark's prices — check official ACTV / MUVE sites next
+  time; Florence/Venice hotels and halal places not re-checked.
+- Rotation stopped after: flr, vce. Next: mil, amf.
+
 ## 2026-11-23
 - Exchange rates: €1 ≈ A$1.65 (ECB 1.6487 on 20 Nov; Bloomberg 1.6470; was 1.63). ECB 20 Nov: GBP 0.837, CHF 0.922,
   CZK 24.47, DKK 7.475, HUF 373.6, PLN 4.46, SEK 11.21, NOK 10.72, ISK 137.2, TRY 55.6. RON (13 Nov) and RSD/MKD/ALL/RUB
