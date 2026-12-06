@@ -1313,7 +1313,7 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
   <section class="out" id="out" aria-live="polite"></section>
 </main>
 
-<footer class="refresh" id="refreshFooter">Data last refreshed: 30 Nov 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
+<footer class="refresh" id="refreshFooter">Data last refreshed: 7 Dec 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
 <script>
   window.onerror = function (msg) {
     var n = document.getElementById("nojs"), e = document.getElementById("jsError");
@@ -1341,18 +1341,18 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-11-30", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-12-07", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-11-30: EUR/AUD ≈ 1.65 (ECB 1.6487 on 20 Nov; 27 Nov AUD rate not found);
-   GBP, CHF, SEK from the ECB reference rates of 27 Nov; CZK, DKK, HUF, ISK, PLN, NOK, TRY from 20 Nov; RON from 13 Nov;
+   Everything converts through the euro. Checked 2026-12-07: EUR/AUD ≈ 1.64 (ECB 1.6444 on 4 Dec);
+   GBP, CHF, CZK, HUF, PLN, SEK, NOK, TRY from the ECB reference rates of 4 Dec; DKK, ISK from 20 Nov; RON from 13 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
-  eurAud: 1.65,
-  perEur: { EUR: 1, GBP: 0.835, CHF: 0.916, CZK: 24.47, HUF: 373.6, PLN: 4.46, DKK: 7.475, SEK: 11.21, NOK: 10.72, ISK: 137.2, RON: 5.35,
-    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.6, RUB: 91.3 },
+  eurAud: 1.64,
+  perEur: { EUR: 1, GBP: 0.834, CHF: 0.922, CZK: 24.40, HUF: 369.7, PLN: 4.45, DKK: 7.475, SEK: 11.24, NOK: 10.75, ISK: 137.2, RON: 5.35,
+    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.1, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
   rs: "RSD", mk: "MKD", al: "ALL", ba: "BAM", tr: "TRY", ru: "RUB" };
@@ -2585,7 +2585,7 @@ Object.assign(CITIES, {
       { tier: "budget", n: "Ostello Bello Grande or Hotel Berna", area: "Centrale", note: "Good value near the station." },
     ],
     getAround: "Four metro lines; tap contactless (€2.20). Trains to Lake Como (Varenna, Como) from Centrale and Cadorna.",
-    arrive: "Malpensa: Malpensa Express to Cadorna or Centrale (~45–50 min, €13). Linate: metro M4 to the centre (~15 min).",
+    arrive: "Malpensa: Malpensa Express to Cadorna or Centrale (~45–50 min, ~€15). Linate: metro M4 to the centre (~15 min).",
     depart: "Malpensa Express ~50 min; leave 3 h before long-haul.",
     dishes: ["Risotto alla milanese (saffron — check stock and wine)", "Cotoletta alla milanese — veal; halal versions at halal restaurants", "Panettone (Christmas cake)", "Panzerotti from Luini (fried pastries — choose mozzarella/tomato)"],
     halal: [
@@ -2664,11 +2664,11 @@ Object.assign(CITIES, {
         x: "Ferry from Sorrento (~40 min, Apr–Oct) or SITA bus (~1 h).",
         d: "The postcard village of pastel houses, boutiques and the Spiaggia Grande.",
         tip: "Comfy shoes — it's all steps." },
-      { n: "Capri & the Blue Grotto", t: ["nature", "photo", "adventure"], s: ["full"], h: "Full day", c: "Ferry ~€25 + grotto ~€18", ll: [40.5500, 14.2430], r: 3,
+      { n: "Capri & the Blue Grotto", t: ["nature", "photo", "adventure"], s: ["full"], h: "Full day", c: "Ferry ~€25 + grotto €19 entry + ~€24 boat", ll: [40.5500, 14.2430], r: 3,
         x: "Ferry from Sorrento (~25 min).",
         d: "Boat around the island, the Blue Grotto, the chairlift up Monte Solaro and Anacapri.",
         tip: "The grotto closes in rough seas." },
-      { n: "Pompeii", t: ["history"], s: ["m", "e"], h: "3–4 h", c: "~€22", ll: [40.7490, 14.4848], r: 3,
+      { n: "Pompeii", t: ["history"], s: ["m", "e"], h: "3–4 h", c: "€20 (€25 Pompeii+)", ll: [40.7490, 14.4848], r: 3,
         x: "Circumvesuviana train from Sorrento to Pompei Scavi (~30 min).",
         d: "A Roman city frozen in 79 AD: villas, frescoes, bakeries and the amphitheatre.",
         tip: "Bring water and a hat; there's little shade. Book timed tickets." },

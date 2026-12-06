@@ -2,6 +2,21 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-12-07
+- Exchange rates: €1 ≈ A$1.64 (ECB 1.6444 on 4 Dec; was 1.65). ECB 4 Dec: GBP 0.834, CHF 0.922, CZK 24.40, HUF 369.7,
+  PLN 4.45, SEK 11.24, NOK 10.75, TRY 55.1. DKK, ISK, RON, RSD, MKD, ALL, RUB unchanged.
+- Entry rules: ETIAS — still no start date (early-December reporting; Commission will give several months' notice);
+  UK ETA £20 (no further change reported); Türkiye visa-free 90/180 for Australians since 17 Apr 2026; Russia
+  "Do not travel" (Smartraveller, DFAT). No changes.
+- Cities reviewed: **Milan** — Malpensa Express €13 → ~€15 one way (MilanoFree, Hemenhesap 2026; official tariff PDF
+  not readable); metro €2.20 per 90 min and €7.60 day ticket confirmed (atm.it); paper tickets reportedly withdrawn from
+  1 Jan 2026 (contactless only — app text already says "tap contactless"); Last Supper €15 + fee, closed Mondays,
+  confirmed. **Amalfi Coast (Sorrento)** — Blue Grotto ~€18 → €19 entry + ~€24 boat (capri.net); Pompeii ~€22 → €20
+  (€25 Pompeii+) from 12 Jan 2026 (pompeiisites.org, as for Rome).
+- Unverified / left as is: Sforza Castle museums (€5 vs €10 across 2026 guides); Duomo rooftop lift (€20–28); Curreri
+  airport bus fare; Milan/Sorrento hotels and halal places not re-checked.
+- Rotation stopped after: mil, amf (end of cities-italy.js). Next: bcn, mad (cities-iberia.js).
+
 ## 2026-11-30
 - Exchange rates: €1 ≈ A$1.65 unchanged (27 Nov ECB AUD rate not found; 20 Nov 1.6487). ECB 27 Nov: GBP 0.837 → 0.835,
   CHF 0.922 → 0.916, SEK 11.21 unchanged (Central Bank of Malta, Bank of Finland). Others unchanged.
