@@ -2,6 +2,24 @@
 
 Newest first. Each daily refresh adds an entry (see `tools/REFRESH.md`).
 
+## 2026-12-14
+- Exchange rates: €1 ≈ A$1.66 (ECB 1.6561 on 11 Dec; was 1.64). ECB 11 Dec: GBP 0.835, CHF 0.930, CZK 24.50,
+  HUF 368.4, PLN 4.47, SEK 11.28, NOK 10.73, TRY 55.4. Others unchanged.
+- Entry rules: ETIAS — still no official date. One secondary site (schengentraveler.com) says the Commission stated on
+  1 Dec 2026 that ETIAS is "planned to start in the second quarter of 2027"; not found on travel-europe.europa.eu, so
+  the app's "widely expected in 2027" wording is unchanged — check the official page next week. UK ETA £20, Türkiye
+  visa-free, Russia "Do not travel" — no changes found.
+- Cities reviewed: **Barcelona** — T-casual ~€12.15 → €13 (TMB 2026 fares from 15 Jan, barcelonasecreta.com);
+  Aerobús ~€7.25 → €7.45 (aerobusbarcelona.es); Montserrat ~€40 → ~€50 Trans Montserrat (Sept 2026 article);
+  Sagrada Família ~€26 / towers ~€36 and Park Güell €18 confirmed. Barcelona's tourist tax roughly doubled from
+  1 Apr 2026 (e.g. €3.40 + up to €8 city surcharge per night at 4★, idealista) — the app's generic "€1–10" hotel-tax
+  hint may undershoot for Barcelona. **Madrid** — 10-trip Metrobús ~€12.20 → €7.30 (esmadrid.com, valid to
+  31 Dec 2026); single €1.50–2 and €33 airport taxi confirmed.
+- Unverified / left as is: Casa Batlló (dynamic €29–55); Mezquita de Córdoba (€13–15 vs official snippet); Prado and
+  Royal Palace prices not found; Barcelona/Madrid hotels and halal places not re-checked.
+- Note: the smoke test's headless browser can't reach cdn.jsdelivr.net (blocked by the session network); all tests still PASS.
+- Rotation stopped after: bcn, mad. Next: svq, grx.
+
 ## 2026-12-07
 - Exchange rates: €1 ≈ A$1.64 (ECB 1.6444 on 4 Dec; was 1.65). ECB 4 Dec: GBP 0.834, CHF 0.922, CZK 24.40, HUF 369.7,
   PLN 4.45, SEK 11.24, NOK 10.75, TRY 55.1. DKK, ISK, RON, RSD, MKD, ALL, RUB unchanged.

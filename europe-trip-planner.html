@@ -1313,7 +1313,7 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
   <section class="out" id="out" aria-live="polite"></section>
 </main>
 
-<footer class="refresh" id="refreshFooter">Data last refreshed: 7 Dec 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
+<footer class="refresh" id="refreshFooter">Data last refreshed: 14 Dec 2026 (exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport). Checked daily.</footer>
 <script>
   window.onerror = function (msg) {
     var n = document.getElementById("nojs"), e = document.getElementById("jsError");
@@ -1341,18 +1341,18 @@ body.pv-screen .pv-page { margin: 12px auto; padding: 10mm; box-shadow: 0 2px 12
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-12-07", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-12-14", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-12-07: EUR/AUD ≈ 1.64 (ECB 1.6444 on 4 Dec);
-   GBP, CHF, CZK, HUF, PLN, SEK, NOK, TRY from the ECB reference rates of 4 Dec; DKK, ISK from 20 Nov; RON from 13 Nov;
+   Everything converts through the euro. Checked 2026-12-14: EUR/AUD ≈ 1.66 (ECB 1.6561 on 11 Dec);
+   GBP, CHF, CZK, HUF, PLN, SEK, NOK, TRY from the ECB reference rates of 11 Dec; DKK, ISK from 20 Nov; RON from 13 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
-  eurAud: 1.64,
-  perEur: { EUR: 1, GBP: 0.834, CHF: 0.922, CZK: 24.40, HUF: 369.7, PLN: 4.45, DKK: 7.475, SEK: 11.24, NOK: 10.75, ISK: 137.2, RON: 5.35,
-    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.1, RUB: 91.3 },
+  eurAud: 1.66,
+  perEur: { EUR: 1, GBP: 0.835, CHF: 0.930, CZK: 24.50, HUF: 368.4, PLN: 4.47, DKK: 7.475, SEK: 11.28, NOK: 10.73, ISK: 137.2, RON: 5.35,
+    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.4, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
   rs: "RSD", mk: "MKD", al: "ALL", ba: "BAM", tr: "TRY", ru: "RUB" };
@@ -2702,8 +2702,8 @@ Object.assign(CITIES, {
       { tier: "mid", n: "Hotel Casa Fuster or H10 Metropolitan", area: "Eixample", note: "Modernista style, rooftop pools." },
       { tier: "budget", n: "Generator Barcelona or Ibis Styles Centre", area: "Gràcia / Eixample", note: "From ~€100 (plus the city tourist tax)." },
     ],
-    getAround: "Metro is excellent (T-casual 10 rides ~€12.15, or Hola Barcelona passes). Walk the Gothic Quarter and Eixample. Pickpocketing is common on Las Ramblas, metro L3 and the beach — keep phones zipped away.",
-    arrive: "El Prat: Aerobús to Plaça de Catalunya (~35 min, ~€7.25) or metro L9 Sud. Taxi ~€35–40.",
+    getAround: "Metro is excellent (T-casual 10 rides €13, or Hola Barcelona passes). Walk the Gothic Quarter and Eixample. Pickpocketing is common on Las Ramblas, metro L3 and the beach — keep phones zipped away.",
+    arrive: "El Prat: Aerobús to Plaça de Catalunya (~35 min, €7.45) or metro L9 Sud. Taxi ~€35–40.",
     depart: "Aerobús ~35 min; leave 3 h before long-haul. High-speed trains to Madrid and France leave from Barcelona Sants.",
     dishes: ["Pan con tomate (bread rubbed with tomato and olive oil)", "Seafood paella (choose 'paella de marisco'; avoid 'mixta' with chorizo/pork)", "Patatas bravas", "Crema catalana", "Churros con chocolate", "Avoid: jamón, chorizo, butifarra — pork is everywhere in tapas"],
     halal: [
@@ -2751,7 +2751,7 @@ Object.assign(CITIES, {
       { n: "Barceloneta beach", t: ["relaxing", "family"], s: ["e"], h: "2 h", c: "Free", ll: [41.3784, 2.1925], r: 1,
         d: "City beach and seafront promenade.",
         tip: "Leave valuables at the hotel." },
-      { n: "Montserrat", t: ["nature", "photo", "history"], s: ["full"], h: "Full day", c: "~€40 combined ticket", ll: [41.5933, 1.8375], r: 2,
+      { n: "Montserrat", t: ["nature", "photo", "history"], s: ["full"], h: "Full day", c: "~€50 Trans Montserrat ticket", ll: [41.5933, 1.8375], r: 2,
         x: "R5 train from Plaça d'Espanya (~1 h) + rack railway or cable car.",
         d: "Monastery among serrated mountains, hiking trails and the Black Madonna.",
         tip: "The 'Trans Montserrat' ticket bundles train and rack railway." },
@@ -2769,7 +2769,7 @@ Object.assign(CITIES, {
       { tier: "mid", n: "Hotel Riu Plaza España or Hotel Catalonia Gran Vía", area: "Gran Vía", note: "Rooftop views." },
       { tier: "budget", n: "The Hat Madrid or Ibis Styles Centro", area: "Centre", note: "From ~€90." },
     ],
-    getAround: "Walk the centre; the metro is cheap (single ~€1.50–2, 10-trip card ~€12.20). Cabify and Uber work well.",
+    getAround: "Walk the centre; the metro is cheap (single €1.50–2, 10-trip card €7.30). Cabify and Uber work well.",
     arrive: "Barajas: Metro L8 + L10 (~40 min, ~€5) or the Exprés Aeropuerto bus to Atocha/Cibeles (24 h, €5). Taxi fixed €33 to the centre.",
     depart: "Leave 3 h before long-haul. AVE trains leave from Atocha (south) and Chamartín (north).",
     dishes: ["Churros con chocolate (San Ginés, open since 1894)", "Tortilla española (potato omelette)", "Calamari sandwich (bocadillo de calamares)", "Patatas bravas", "Avoid: cocido madrileño and callos (pork), jamón"],

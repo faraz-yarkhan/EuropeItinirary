@@ -13,18 +13,18 @@
 
 /* ---------- DATA REFRESH — updated by the daily refresh (see tools/REFRESH.md) ---------- */
 const DATA_INFO = {
-  refreshed: "2026-12-07", // date the data was last checked (YYYY-MM-DD)
+  refreshed: "2026-12-14", // date the data was last checked (YYYY-MM-DD)
   covers: "exchange rates, entry rules for Australians, Sydney flights, prices, opening days, hotels, halal food and transport",
 };
 /* Exchange rates: eurAud = A$ per €1 (mid-market); perEur = units of each currency per €1 (ECB reference rates).
-   Everything converts through the euro. Checked 2026-12-07: EUR/AUD ≈ 1.64 (ECB 1.6444 on 4 Dec);
-   GBP, CHF, CZK, HUF, PLN, SEK, NOK, TRY from the ECB reference rates of 4 Dec; DKK, ISK from 20 Nov; RON from 13 Nov;
+   Everything converts through the euro. Checked 2026-12-14: EUR/AUD ≈ 1.66 (ECB 1.6561 on 11 Dec);
+   GBP, CHF, CZK, HUF, PLN, SEK, NOK, TRY from the ECB reference rates of 11 Dec; DKK, ISK from 20 Nov; RON from 13 Nov;
    RSD = National Bank of Serbia middle rate 9 Nov; MKD from XE 9 Nov; ALL from market rates 5 Nov; RUB from market rates
    8 Nov (the ECB no longer publishes a rouble rate). */
 const FX = {
-  eurAud: 1.64,
-  perEur: { EUR: 1, GBP: 0.834, CHF: 0.922, CZK: 24.40, HUF: 369.7, PLN: 4.45, DKK: 7.475, SEK: 11.24, NOK: 10.75, ISK: 137.2, RON: 5.35,
-    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.1, RUB: 91.3 },
+  eurAud: 1.66,
+  perEur: { EUR: 1, GBP: 0.835, CHF: 0.930, CZK: 24.50, HUF: 368.4, PLN: 4.47, DKK: 7.475, SEK: 11.28, NOK: 10.73, ISK: 137.2, RON: 5.35,
+    RSD: 117.6, MKD: 61.5, ALL: 90.6, BAM: 1.95583, TRY: 55.4, RUB: 91.3 },
 };
 const CUR_CODE = { gb: "GBP", ch: "CHF", cz: "CZK", hu: "HUF", pl: "PLN", dk: "DKK", se: "SEK", no: "NOK", is: "ISK", ro: "RON",
   rs: "RSD", mk: "MKD", al: "ALL", ba: "BAM", tr: "TRY", ru: "RUB" };
